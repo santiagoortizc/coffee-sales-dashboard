@@ -170,7 +170,7 @@ coffee-sales-dashboard/
 
 **Santiago**
 Estudiante de Ingeniería de Sistemas — Colombia
-[LinkedIn](#) · [GitHub](#)
+[LinkedIn](#https://www.linkedin.com/in/santiagooc) · [GitHub](https://github.com/santiagoortizc)
 
 ---
 
